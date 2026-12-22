@@ -4,8 +4,7 @@
 
 ## 下载
 
-在 [Releases](https://github.com/yifeiwang2005-creator/CueMate/releases/latest) 页面下载 `CueMate-macOS-AppleSilicon-v0.1.0.zip`，解压后查看 `使用说明.md`。包内附有第三方许可与源码材料。
-
+安装包尚待上传至 [Releases](https://github.com/yifeiwang2005-creator/CueMate/releases/latest)。上传后请下载 `CueMate-macOS-AppleSilicon-v0.1.0.zip`，解压后查看 `使用说明.md`。包内附有第三方许可与源码材料。
 ## 系统要求
 
 - Apple 芯片 Mac。当前仅在 macOS 14.7.6 的 Apple 芯片电脑上进行过离线自检，其他环境尚未验证。
